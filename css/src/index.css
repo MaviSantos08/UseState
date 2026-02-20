@@ -1,0 +1,21 @@
+*{
+  margin: 0;
+  padding: 0%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* CTRL + K + = atalho para comentário */
+
+body {
+  padding-bottom: 500px;
+}
+
+h1{
+  color: red;
+}
+
+.red-title {
+font-size: 50px;
+color: red;
+background-color: black;
+}
